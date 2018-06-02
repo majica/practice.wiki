@@ -4,8 +4,10 @@ Working mainly with people not preset in SF today (third party), many different 
 # CSR Manager
 I am the person who runs the customer service oprations and I want to see the big picture view of how teams are doing. I allocate people in my team to key accounts that have their own processes 
 
-# Analyst
-
 # Customer
 
 # Sales Rep
+
+# Analyst
+
+# Others
